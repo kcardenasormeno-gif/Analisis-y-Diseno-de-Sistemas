@@ -1,5 +1,5 @@
 # ============================================================
-# CAMPUS ATENCION
+# # Actividad 6 - Campus Atención
 # Sistema de recepcion y gestion de consultas universitarias
 # Prototipo academico desarrollado con R + Shiny
 #
