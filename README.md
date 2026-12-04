@@ -9,7 +9,7 @@ Portafolio del curso con once actividades. El proyecto de registro académico NE
 | [Actividad 3 · Simulación de registros pendientes](actividad-03-simulacion/README.md) | R | Comparar demanda y capacidad durante seis intervalos. |
 | [Actividad 4 · Muestreo y análisis estadístico](actividad-04-muestreo-y-analisis/README.md) | R | Analizar evaluaciones y encuestas simuladas sobre una muestra de 91 estudiantes. |
 | [Actividad 5 · Prototipo NEXA con RDS](actividad-05-proyecto-nexa-rds/README.md) | R y Shiny | Revisar el diseño de los perfiles y el almacenamiento local. |
-| [Actividad 6 · Práctica de la semana 9: Campus Atención](actividad-06-practica-semana-09/README.md) | R y Shiny | Modelar el registro, la respuesta y el seguimiento de consultas universitarias. |
+| [Actividad 6 · Campus Atención](actividad-06-practica/README.md) | R y Shiny | Modelar el registro, la respuesta y el seguimiento de consultas universitarias. |
 | [Actividad 7 · NEXA 3_6](actividad-07-nexa-3-6/README.md) | R, Shiny y SQL Server | Examinar la transición del prototipo académico a SQL Server. |
 | [Actividad 8 · APP PRÁCTICA](actividad-08-app-practica/README.md) | R, Shiny y SQL Server | Aplicar la conexión y las consultas a la práctica hospitalaria Hospital Care 2.0. |
 | [Actividad 9 · ComercioTech](actividad-09-comerciotech/README.md) | R y Shiny | Analizar 5 000 transacciones simuladas y comparar ventas por fecha, categoría y región. |
