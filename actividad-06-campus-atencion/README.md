@@ -1,4 +1,4 @@
-# Actividad 6 · Campus Atención
+# Actividad 6 · Campus_Atención
 
 Campus Atención es un prototipo de atención de consultas universitarias elaborado con R y Shiny. En una sesión de demostración se puede seguir el recorrido de una solicitud desde el registro por el estudiante hasta la respuesta del administrador. Los dos perfiles se seleccionan desde la pantalla de inicio. Las solicitudes y los avisos se guardan en la memoria de esa sesión.
 
